@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>StudyMind AI – Your Personal Learning Space</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="theme-color" content="#0D0D0D">
+<link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="logo">🧠 StudyMind <span>AI</span></div>
+<nav id="nav" aria-label="Sections"><button data-t="home" class="on">Dashboard</button><button data-t="notes">Notes</button><button data-t="cards">Flashcards</button><button data-t="quiz">Quiz</button><button data-t="focus">Focus</button></nav></header>
+<main>
+<section id="home" class="tab on"><h1>Your personal learning space</h1><p class="mu">Capture notes, build flashcards, test yourself and stay focused.</p><div class="stats" id="stats"></div></section>
+<section id="notes" class="tab"><h2>Notes</h2><form id="nf"><input id="nt" placeholder="Title" required><textarea id="nb" rows="5" placeholder="Write or paste your study notes…" required></textarea><button class="b">Save note</button></form><div id="nl"></div></section>
+<section id="cards" class="tab"><h2>Flashcards</h2><form id="cf"><input id="cq" placeholder="Question" required><input id="ca" placeholder="Answer" required><button class="b">Add card</button></form><div id="cv"></div></section>
+<section id="quiz" class="tab"><h2>Quiz</h2><div id="qv"></div></section>
+<section id="focus" class="tab"><h2>Focus timer</h2><div class="card center"><div id="tm" class="big">25:00</div><p id="tl" class="mu">Focus session</p><button class="b" id="ts">Start</button> <button class="b o" id="tr">Reset</button></div></section>
+</main><div id="toast" role="status"></div>
+<script src="script.js"></script></body></html>
